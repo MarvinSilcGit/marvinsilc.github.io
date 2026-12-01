@@ -198,12 +198,11 @@ a, img{
 blockquote{
   
   font-style: italic;
-  
   text-align: justify;
 }
 
 video{
 
-  width: 1000px;
-  height: 562px;
+  width: 100%;
+  height: auto;
 }
